@@ -1,0 +1,15 @@
+// Factorial recursivo: función con parámetro, retorno y recursión.
+
+funcion factorial(n: entero): entero {
+    si n <= 1 {
+        retornar 1;
+    }
+    retornar n * factorial(n - 1);
+}
+
+var resultado: entero = factorial(5);
+escribir("5! =", resultado);
+
+para i desde 0 hasta 6 {
+    escribir(aTexto(i) + "! = " + aTexto(factorial(i)));
+}
